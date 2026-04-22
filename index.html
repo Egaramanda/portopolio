@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Ega</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f8f8;
+    color:#111827;
+}
+
+/* NAVBAR */
+nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+    background:white;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+    position:fixed;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#6d28d9;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#111827;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#6d28d9;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 80px 50px;
+}
+
+.hero-text{
+    width:55%;
+}
+
+.hero-text h3{
+    font-size:38px;
+    color:#6d28d9;
+    margin-bottom:15px;
+}
+
+.hero-text h1{
+    font-size:65px;
+    line-height:1.2;
+    margin-bottom:15px;
+}
+
+.hero-text h2{
+    font-size:30px;
+    font-weight:500;
+    color:#374151;
+    margin-bottom:25px;
+}
+
+.hero-text p{
+    font-size:22px;
+    color:#555;
+    margin-bottom:35px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    padding:18px 38px;
+    background:#6d28d9;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#4c1d95;
+}
+
+/* FOTO */
+.hero-img{
+    width:40%;
+    text-align:center;
+}
+
+.circle{
+    width:430px;
+    height:430px;
+    background:#6d28d9;
+    border-radius:50%;
+    margin:auto;
+    overflow:hidden;
+}
+
+.circle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* SECTION */
+section{
+    padding:100px 80px;
+}
+
+.title{
+    font-size:45px;
+    margin-bottom:35px;
+    color:#6d28d9;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.06);
+    margin-top:20px;
+}
+
+/* CERTIFIKAT */
+.gallery img{
+    width:260px;
+    border-radius:15px;
+    margin:10px;
+}
+
+/* ICON */
+.icons a{
+    display:inline-block;
+    width:70px;
+    height:70px;
+    line-height:70px;
+    text-align:center;
+    border-radius:50%;
+    background:#6d28d9;
+    color:white;
+    font-size:30px;
+    margin:10px;
+    transition:0.3s;
+}
+
+.icons a:hover{
+    transform:translateY(-8px);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#6d28d9;
+    color:white;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text,
+.hero-img{
+    width:100%;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.circle{
+    width:280px;
+    height:280px;
+    margin-bottom:30px;
+}
+
+nav{
+    padding:20px;
+}
+
+nav ul{
+    display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Ega</div>
+
+<ul>
+<li><a href="#home">Beranda</a></li>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#cv">CV</a></li>
+<li><a href="#sertifikat">Sertifikat</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+<h3>Halo Semua 👋 Saya</h3>
+<h1>Ega Ramanda Futri</h1>
+<h2>Siswa SMK NEGERI 1 CIOMAS</h2>
+
+<p>
+Portofolio ini menampilkan profil, sertifikat, dan kontak saya sebagai siswa Rekayasa Perangkat Lunak.
+</p>
+
+<a href="#kontak" class="btn">Hubungi Saya</a>
+</div>
+
+<div class="hero-img">
+<div class="circle">
+<img src="foto.jpg.jpeg">
+</div>
+</div>
+
+</section>
+
+<section id="tentang">
+<h1 class="title">Tentang Saya</h1>
+
+<div class="card">
+Saya adalah siswa SMK jurusan Rekayasa Perangkat Lunak yang memiliki minat di bidang teknologi, pengembangan sistem, digital marketing, dan media sosial. Saya tertarik pada pembuatan website, pembuatan konten, promosi produk, serta pengelolaan media sosial. Saya memiliki semangat belajar yang tinggi, mampu beradaptasi dengan lingkungan kerja, dan siap berkontribusi secara maksimal selama kegiatan PKL.
+
+</section>
+
+<section id="cv">
+<h1 class="title">CV Saya</h1>
+
+<div class="card">
+<a href="cv.jpg.jpg" target="_blank" class="btn">Lihat CV</a>
+</div>
+</section>
+
+<section id="sertifikat">
+<h1 class="title">Sertifikat</h1>
+
+<div class="card gallery">
+<img src="sertifikat1.jpg.png">
+<img src="sertifikat2.jpg.png">
+<img src="sertifikat3.jpg.png">
+</div>
+</section>
+
+<section id="kontak">
+<h1 class="title">Hubungi Saya</h1>
+
+<div class="card icons">
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=egaramandaramanda@gmail.com" target="_blank">
+<i class="fa fa-envelope"></i>
+</a>
+
+<a href="https://www.instagram.com/egaramanda" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://tiktok.com/@rmnda69" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+<a href="https://github.com/usernamekamu" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="https://linktr.ee/egaramandaramanda" target="_blank">
+<i class="fa fa-link"></i>
+</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 Portofolio Ega Ramanda Futri
+</footer>
+
+</body>
+</html>
